@@ -1,0 +1,21 @@
+{
+  "name": "jack-link-reader-hub",
+  "version": "1.0.1",
+  "private": false,
+  "type": "module",
+  "description": "Universal web page reader with metadata, article extraction, summaries, previews, and local history.",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0",
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "ipaddr.js": "^2.2.0",
+    "jsdom": "^25.0.1"
+  }
+}

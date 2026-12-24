@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Baca, ekstrak, dan rangkum halaman web dari satu tempat.">
+  <title>Jack Link Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">J</span> JACK<span class="brand-light">READER</span></a><span class="top-label">● UNIVERSAL WEB READER</span></header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">READ THE WEB DIFFERENTLY</div>
+      <h1>Every link.<br><span>One clear view.</span></h1>
+      <p class="hero-copy">Ekstrak isi artikel, pahami metadata, dan dapatkan ringkasan tanpa gangguan.</p>
+      <form id="reader-form" class="url-form"><input id="url-input" type="url" placeholder="Tempel URL di sini… https://example.com/article" autocomplete="url" required><button id="read-button" type="submit"><span>Baca halaman</span> →</button></form>
+      <p class="form-hint">Mendukung halaman web publik HTTP dan HTTPS.</p><div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+    <section id="result" class="result hidden">
+      <div class="section-heading"><div><span class="eyebrow">YOUR READING SPACE</span><h2>Hasil pembacaan</h2></div><button id="copy-link" class="ghost-button" type="button">Salin URL</button></div>
+      <article class="preview-card"><div class="preview-image-wrap"><img id="preview-image" alt="Preview halaman" class="hidden"><div id="preview-placeholder">LINK PREVIEW</div></div><div class="preview-info"><span id="site-name" class="site-name"></span><h3 id="page-title"></h3><p id="page-description"></p><a id="canonical-link" href="#" target="_blank" rel="noopener noreferrer">Buka halaman asli ↗</a></div></article>
+      <div class="summary-card"><div class="card-heading"><div><span class="eyebrow">QUICK UNDERSTANDING</span><h3>Ringkasan</h3></div><span class="local-tag">LOKAL</span></div><p id="summary-text"></p><div class="stats"><span><b id="word-count">0</b> kata</span><span id="byline">—</span></div></div>
+      <div class="content-card"><div class="card-heading"><h3>Isi artikel</h3><button id="copy-content" class="ghost-button" type="button">Salin teks</button></div><div id="article-content" class="article-content"></div></div>
+      <details class="metadata-card"><summary>Metadata halaman</summary><dl id="metadata-list"></dl></details>
+    </section>
+    <section class="history-section"><div class="section-heading"><div><span class="eyebrow">YOUR DEVICE</span><h2>Riwayat bacaan</h2></div><button id="clear-history" class="ghost-button" type="button">Hapus riwayat</button></div><div id="history-list" class="history-list"></div><p class="privacy-note">Riwayat disimpan di browser perangkat ini.</p></section>
+    <footer><span>JACK READER • 2026</span><span>Built for focused reading.</span></footer>
+  </main>
+</body>
+</html>
